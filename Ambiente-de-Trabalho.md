@@ -13,3 +13,4 @@ Confirmar que tem instalado o JDK 8 ou [descarregar](http://www.oracle.com/techn
 
 Descarregar e instalar a versão actual de [Android Studio](https://developer.android.com/studio/index.html).
 * Instalar as opções Android Studio, Android SDK e Android Virtual Device
+* Na primeira execução, em "SDK Components Setup" seleccionar também "Android Virtual Device"
