@@ -17,3 +17,5 @@ Descarregar e instalar a versão actual de [Android Studio](https://developer.an
 * Recomenda-se que escolha uma directoria de instalação que não contenha caracteres fora da gama básica do ASCII.
 * Instalar as opções Android Studio, Android SDK e Android Virtual Device
 * Na primeira execução, em "SDK Components Setup" seleccionar também "Android Virtual Device"
+
+Criar um novo projecto Android com uma "Basic Activity". Quando o IDE estiver pronto, ir a **File** > **Settings** > **Plugins** e instalar o plugin **Kotlin** da JetBrains.
